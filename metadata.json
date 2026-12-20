@@ -1,0 +1,6 @@
+{
+  "name": "Survival In Your School",
+  "description": "Beta Chapter 1 — Top-down Action RPG với 5 nhân vật, hệ thống 6 chỉ số sinh tồn, Pet Valord và Boss Giáo Viên Toán Học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
